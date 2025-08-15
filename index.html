@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Bean Café - Menu</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter for general text, Playfair Display for headings -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFBF8; /* Light cream background */
+            color: #3A2F2B; /* Dark brown text */
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: #5C4033; /* Richer brown for headings */
+        }
+        /* Custom scroll-to-top button styling */
+        #scrollToTopBtn {
+            display: none; /* Hidden by default */
+            position: fixed; /* Fixed position */
+            bottom: 20px; /* Place at the bottom */
+            right: 20px; /* Place at the right */
+            z-index: 99; /* Ensure it's above other content */
+            border: none; /* Remove borders */
+            outline: none; /* Remove outline */
+            background-color: #5C4033; /* Dark brown background */
+            color: white; /* White text */
+            cursor: pointer; /* Add a mouse pointer on hover */
+            padding: 15px; /* Some padding */
+            border-radius: 50%; /* Rounded corners */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+            transition: background-color 0.3s ease;
+        }
+        #scrollToTopBtn:hover {
+            background-color: #7B5C4B; /* Lighter brown on hover */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header/Hero Section -->
+    <header class="relative h-96 bg-cover bg-center flex items-center justify-center text-white"
+        style="background-image: url('https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="relative z-10 text-center p-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 tracking-wide">Our Crafted Creations</h1>
+            <p class="text-xl md:text-2xl font-light italic">Taste the passion in every sip and bite.</p>
+        </div>
+    </header>
+
+    <!-- Navigation Bar (Sticky) -->
+    <nav id="menu-nav" class="sticky top-0 z-50 bg-white shadow-lg py-4">
+        <div class="container mx-auto px-4 flex flex-wrap justify-center gap-4">
+            <a href="#coffee" class="nav-link text-lg font-medium text-gray-700 hover:text-orange-700 transition duration-300 ease-in-out px-4 py-2 rounded-full hover:bg-orange-100">☕ Coffee</a>
+            <a href="#tea" class="nav-link text-lg font-medium text-gray-700 hover:text-green-700 transition duration-300 ease-in-out px-4 py-2 rounded-full hover:bg-green-100">🍵 Tea</a>
+            <a href="#pastries" class="nav-link text-lg font-medium text-gray-700 hover:text-pink-700 transition duration-300 ease-in-out px-4 py-2 rounded-full hover:bg-pink-100">🥐 Pastries</a>
+            <a href="#food" class="nav-link text-lg font-medium text-gray-700 hover:text-blue-700 transition duration-300 ease-in-out px-4 py-2 rounded-full hover:bg-blue-100">🥪 Food</a>
+            <a href="#specials" class="nav-link text-lg font-medium text-gray-700 hover:text-purple-700 transition duration-300 ease-in-out px-4 py-2 rounded-full hover:bg-purple-100">✨ Specials</a>
+            <!-- New Admin Panel Link -->
+            <a href="/?artifact_id=cafe-admin-panel" class="nav-link text-lg font-medium text-gray-700 hover:text-gray-900 transition duration-300 ease-in-out px-4 py-2 rounded-full hover:bg-gray-200">⚙️ Admin Panel</a>
+        </div>
+    </nav>
+
+    <!-- Main Menu Content -->
+    <main class="container mx-auto px-4 py-12">
+
+        <!-- Coffee Section -->
+        <section id="coffee" class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-10 pb-4 border-b-2 border-orange-200">Our Coffee Selection</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Coffee Item 1: Classic Cappuccino -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">☕</p>
+                    <h3 class="text-2xl font-semibold mb-2">Classic Cappuccino</h3>
+                    <p class="text-gray-600 text-sm mb-4">Rich espresso, steamed milk, and a delicate foam finish.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-orange-700">$4.50</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Espresso Based</span>
+                    </div>
+                </div>
+                <!-- Coffee Item 2: Artisan Pour-Over -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">☕</p>
+                    <h3 class="text-2xl font-semibold mb-2">Artisan Pour-Over</h3>
+                    <p class="text-gray-600 text-sm mb-4">Single-origin beans, meticulously brewed for a clean taste.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-orange-700">$5.00</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Filter Coffee</span>
+                    </div>
+                </div>
+                <!-- Coffee Item 3: Iced Caramel Latte -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">☕</p>
+                    <h3 class="text-2xl font-semibold mb-2">Iced Caramel Latte</h3>
+                    <p class="text-gray-600 text-sm mb-4">Sweet caramel, espresso, milk, and ice. A refreshing treat.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-orange-700">$5.25</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Cold Brew</span>
+                    </div>
+                </div>
+                <!-- Coffee Item 4: Mocha Delight -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">☕</p>
+                    <h3 class="text-2xl font-semibold mb-2">Mocha Delight</h3>
+                    <p class="text-gray-600 text-sm mb-4">Espresso, rich chocolate, and steamed milk, topped with whipped cream.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-orange-700">$4.75</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Specialty</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tea Section -->
+        <section id="tea" class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-10 pb-4 border-b-2 border-green-200">Exquisite Teas</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Tea Item 1: Earl Grey Classic -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🍵</p>
+                    <h3 class="text-2xl font-semibold mb-2">Earl Grey Classic</h3>
+                    <p class="text-gray-600 text-sm mb-4">A timeless blend of black tea infused with bergamot oil.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-green-700">$3.75</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Black Tea</span>
+                    </div>
+                </div>
+                <!-- Tea Item 2: Jasmine Green Tea -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🍵</p>
+                    <h3 class="text-2xl font-semibold mb-2">Jasmine Green Tea</h3>
+                    <p class="text-gray-600 text-sm mb-4">Delicate green tea scented with fresh jasmine blossoms.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-green-700">$3.75</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Green Tea</span>
+                    </div>
+                </div>
+                <!-- Tea Item 3: Peppermint Herbal -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🍵</p>
+                    <h3 class="text-2xl font-semibold mb-2">Peppermint Herbal</h3>
+                    <p class="text-gray-600 text-sm mb-4">A refreshing and soothing herbal infusion, perfect any time.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-green-700">$3.50</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Herbal Tea</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pastries & Desserts Section -->
+        <section id="pastries" class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-10 pb-4 border-b-2 border-pink-200">Freshly Baked Pastries</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Pastry Item 1: Buttery Croissant -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🥐</p>
+                    <h3 class="text-2xl font-semibold mb-2">Buttery Croissant</h3>
+                    <p class="text-gray-600 text-sm mb-4">Flaky and golden, a classic French delight, perfect with coffee.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-pink-700">$3.00</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Vegetarian</span>
+                    </div>
+                </div>
+                <!-- Pastry Item 2: Chocolate Chip Cookie -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🍪</p>
+                    <h3 class="text-2xl font-semibold mb-2">Chocolate Chip Cookie</h3>
+                    <p class="text-gray-600 text-sm mb-4">Warm, gooey, and loaded with rich chocolate chips.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-pink-700">$2.50</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Vegetarian</span>
+                    </div>
+                </div>
+                <!-- Pastry Item 3: Blueberry Muffin -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🧁</p>
+                    <h3 class="text-2xl font-semibold mb-2">Blueberry Muffin</h3>
+                    <p class="text-gray-600 text-sm mb-4">Moist and fluffy, bursting with fresh blueberries.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-pink-700">$3.25</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Vegetarian</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Food Section -->
+        <section id="food" class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-10 pb-4 border-b-2 border-blue-200">Savory Bites & More</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Food Item 1: Avocado Toast -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🍞</p>
+                    <h3 class="text-2xl font-semibold mb-2">Avocado Toast</h3>
+                    <p class="text-gray-600 text-sm mb-4">Toasted sourdough, fresh avocado, chili flakes, and a drizzle of olive oil.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-blue-700">$8.00</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Vegan Option</span>
+                    </div>
+                </div>
+                <!-- Food Item 2: Caprese Panini -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🥪</p>
+                    <h3 class="text-2xl font-semibold mb-2">Caprese Panini</h3>
+                    <p class="text-gray-600 text-sm mb-4">Fresh mozzarella, ripe tomatoes, basil pesto, grilled on ciabatta.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-blue-700">$9.50</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Vegetarian</span>
+                    </div>
+                </div>
+                <!-- Food Item 3: Mediterranean Quinoa Salad -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🥗</p>
+                    <h3 class="text-2xl font-semibold mb-2">Mediterranean Quinoa Salad</h3>
+                    <p class="text-gray-600 text-sm mb-4">Quinoa, cucumber, cherry tomatoes, olives, feta, and lemon vinaigrette.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-blue-700">$10.00</span>
+                        <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">Gluten-Free</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seasonal Specials Section -->
+        <section id="specials" class="mb-16 bg-purple-50 rounded-xl p-8 shadow-inner">
+            <h2 class="text-4xl font-bold text-center mb-10 pb-4 border-b-2 border-purple-200">✨ Seasonal Specials ✨</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <!-- Special Item 1: Pumpkin Spice Latte -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🎃</p>
+                    <h3 class="text-3xl font-semibold mb-2 text-purple-800">Pumpkin Spice Latte</h3>
+                    <p class="text-gray-700 text-base mb-4">Our autumn favorite! Rich espresso, steamed milk, pumpkin, cinnamon, and nutmeg.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-purple-700">$5.50</span>
+                        <span class="text-sm text-gray-500 bg-purple-100 px-4 py-1 rounded-full">Limited Time!</span>
+                    </div>
+                </div>
+                <!-- Special Item 2: Warm Apple Crumble Pie -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl p-6">
+                    <p class="text-6xl text-center mb-4">🥧</p>
+                    <h3 class="text-3xl font-semibold mb-2 text-purple-800">Warm Apple Crumble Pie</h3>
+                    <p class="text-gray-700 text-base mb-4">Homemade apple pie with a buttery crumble topping, served warm.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-purple-700">$6.00</span>
+                        <span class="text-sm text-gray-500 bg-purple-100 px-4 py-1 rounded-full">Seasonal Treat</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2025 The Cozy Bean Café. All rights reserved.</p>
+            <p class="text-sm mt-2">Crafted with <span class="text-red-500">&hearts;</span> for your enjoyment.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" title="Go to top">↑</button>
+
+    <script>
+        // Get the button
+        let scrollToTopBtn = document.getElementById("scrollToTopBtn");
+
+        // When the user scrolls down 20px from the top of the document, show the button
+        window.onscroll = function() {
+            scrollFunction();
+        };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                scrollToTopBtn.style.display = "block";
+            } else {
+                scrollToTopBtn.style.display = "none";
+            }
+        }
+
+        // When the user clicks on the button, scroll to the top of the document
+        scrollToTopBtn.addEventListener("click", function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
